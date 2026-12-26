@@ -1,7 +1,7 @@
 package UserInput;
 import java.util.Scanner;
 
-public class String02{
+public class String02Input{
     public static void main(String[] args)
     {
         Scanner sc= new Scanner(System.in);

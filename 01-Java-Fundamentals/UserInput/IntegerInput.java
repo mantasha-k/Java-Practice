@@ -1,21 +1,20 @@
 package UserInput;
 import java.util.Scanner;
 
-public class Float {
-    
+public class IntegerInput
+{
     public static void main(String[] args)
     {
         System.out.println("Taking input from the user: ");
 
         Scanner sc=new Scanner(System.in);
-
         System.out.println("Enter number 1");
-        float a=sc.nextFloat();
+        int a=sc.nextInt();
 
         System.out.println("Enter number 2");
-        float b=sc.nextFloat();
+        int b=sc.nextInt();
 
-        float sum=a+b;
+        int sum=a+b;
 
         System.out.println("The sum of these numbers is");
         System.out.println(sum);

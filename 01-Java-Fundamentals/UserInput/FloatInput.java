@@ -1,7 +1,7 @@
 package UserInput;
 import java.util.Scanner;
 
-public class Byte {
+public class FloatInput {
     
     public static void main(String[] args)
     {
@@ -10,13 +10,12 @@ public class Byte {
         Scanner sc=new Scanner(System.in);
 
         System.out.println("Enter number 1");
-        byte a=sc.nextByte();
+        float a=sc.nextFloat();
 
         System.out.println("Enter number 2");
-        byte b=sc.nextByte();
+        float b=sc.nextFloat();
 
-        //byte sum=a+b; //a+b is evaluated as int here...so phle typecast krdo int se byte me then assign kro 
-        byte sum = (byte)(a + b);
+        float sum=a+b;
 
         System.out.println("The sum of these numbers is");
         System.out.println(sum);

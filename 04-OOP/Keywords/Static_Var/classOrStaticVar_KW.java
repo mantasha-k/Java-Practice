@@ -6,11 +6,11 @@
 
 //Example 1: Static variable shared by all objects
 
-class classOrStaticVar {
+class classOrStaticVar_KW {
     int rollNo;//instance var--> each obj will have its own copy
     static String college = "Amity University";
 
-    classOrStaticVar(int r) {
+    classOrStaticVar_KW(int r) {
         rollNo = r;
     }
 
@@ -19,8 +19,8 @@ class classOrStaticVar {
     }
 
     public static void main(String[] args) {
-        classOrStaticVar s1 = new classOrStaticVar(101);
-        classOrStaticVar s2 = new classOrStaticVar(102);
+        classOrStaticVar_KW s1 = new classOrStaticVar_KW(101);
+        classOrStaticVar_KW s2 = new classOrStaticVar_KW(102);
 
         s1.display();
         s2.display();
